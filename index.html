@@ -65,18 +65,21 @@
     }
 
     .brand-logo {
-      width: 40px;
-      height: 40px;
+      width: 42px;
+      height: 42px;
       border-radius: 11px;
       background: var(--primary);
       color: var(--primary-text);
       display: grid;
       place-items: center;
-      font-weight: 900;
-      font-size: 20px;
       box-shadow: 0 3px 8px rgba(245, 184, 0, 0.35);
     }
-
+.brand-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
     .brand-title {
       font-size: 19px;
       font-weight: 800;
@@ -864,7 +867,9 @@
   <header>
     <div class="header-top">
       <div class="brand" id="brandTrigger" onclick="handleBrandTap()">
-        <div class="brand-logo">P</div>
+        <div class="brand-logo">
+  <img src="logo.png" alt="1796061399616.jpg" />
+</div>
         <div>
           <div class="brand-title">Parvaaz Store</div>
           <div class="brand-sub">Har Zaroorat Ki Cheez Aik Jagah</div>
